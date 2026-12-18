@@ -1,0 +1,37 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://cl38gs2r5ru5t"
+path="res://.godot/imported/bike_1_texture_pbr_20250901_normal.jpg-c94843a585de60c4f2ce6d419aeb43c0.ctex"
+metadata={
+"vram_texture": false
+}
+generator_parameters={
+"md5": "4534529834b76824e98113bd8e31e746"
+}
+
+[deps]
+
+source_file="res://assets/models/classic/bike_1_texture_pbr_20250901_normal.jpg"
+dest_files=["res://.godot/imported/bike_1_texture_pbr_20250901_normal.jpg-c94843a585de60c4f2ce6d419aeb43c0.ctex"]
+
+[params]
+
+compress/mode=0
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=0
+roughness/src_normal=""
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=1
