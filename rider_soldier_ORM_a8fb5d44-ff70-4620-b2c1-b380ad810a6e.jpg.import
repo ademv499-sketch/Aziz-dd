@@ -1,0 +1,37 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://cyfiq241q0sl"
+path="res://.godot/imported/rider_soldier_ORM_a8fb5d44-ff70-4620-b2c1-b380ad810a6e.jpg-d05ec68aef530ef7e2404d3e890f4548.ctex"
+metadata={
+"vram_texture": false
+}
+generator_parameters={
+"md5": "b2e248e34dd9447cd571c3a2ec0a423c"
+}
+
+[deps]
+
+source_file="res://assets/models/generated/rider_soldier_ORM_a8fb5d44-ff70-4620-b2c1-b380ad810a6e.jpg"
+dest_files=["res://.godot/imported/rider_soldier_ORM_a8fb5d44-ff70-4620-b2c1-b380ad810a6e.jpg-d05ec68aef530ef7e2404d3e890f4548.ctex"]
+
+[params]
+
+compress/mode=0
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=0
+roughness/src_normal=""
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=1
